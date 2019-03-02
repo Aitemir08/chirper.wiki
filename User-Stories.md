@@ -1,5 +1,3 @@
-# User Stories
-
 ## Users
 
 * Administrator
@@ -25,3 +23,4 @@
 * Repost other user chirps
 * Add likes to chirps 
 * Log Out
+
